@@ -1,0 +1,27 @@
+{
+  "validationResults": {
+    "activeManifest": {
+      "success": [
+        {
+          "code": "claimSignature.validated"
+        },
+        {
+          "code": "assertion.dataHash.match"
+        }
+      ],
+      "informational": [
+        {
+          "code": "signingCredential.ocsp.skipped"
+        }
+      ],
+      "failure": [
+        {
+          "code": "claimSignature.outsideValidity"
+        },
+        {
+          "code": "assertion.dataHash.mismatch"
+        }
+      ]
+    }
+  }
+}
