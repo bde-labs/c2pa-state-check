@@ -1,0 +1,39 @@
+{
+  "validationResults": {
+    "activeManifest": {
+      "success": [
+        {
+          "code": "claimSignature.validated"
+        },
+        {
+          "code": "claimSignature.insideValidity"
+        },
+        {
+          "code": "signingCredential.trusted"
+        },
+        {
+          "code": "signingCredential.ocsp.notRevoked"
+        },
+        {
+          "code": "assertion.dataHash.match"
+        }
+      ],
+      "informational": [
+        {
+          "code": "timeOfSigning.insideValidity"
+        }
+      ],
+      "failure": []
+    }
+  },
+  "actions": [
+    {
+      "action": "c2pa.created",
+      "digitalSourceType": "https://example.com/made-up-source-type"
+    },
+    {
+      "action": "c2pa.edited"
+    }
+  ],
+  "allActionsIncluded": true
+}
