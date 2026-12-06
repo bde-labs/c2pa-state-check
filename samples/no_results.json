@@ -1,0 +1,9 @@
+{
+  "actions": [
+    {
+      "action": "c2pa.created",
+      "digitalSourceType": "https://example.com/made-up-source-type"
+    }
+  ],
+  "allActionsIncluded": true
+}

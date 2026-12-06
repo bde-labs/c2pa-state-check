@@ -1,0 +1,51 @@
+{
+  "validationResults": {
+    "activeManifest": {
+      "success": [
+        {
+          "code": "claimSignature.validated"
+        },
+        {
+          "code": "claimSignature.insideValidity"
+        },
+        {
+          "code": "assertion.dataHash.match"
+        },
+        {
+          "code": "com.example.extra-check"
+        }
+      ],
+      "informational": [],
+      "failure": [
+        {
+          "code": "signingCredential.untrusted"
+        },
+        {
+          "code": "cawg.identity.sig_invalid"
+        }
+      ]
+    },
+    "ingredientDeltas": [
+      {
+        "validationDeltas": {
+          "success": [],
+          "informational": [],
+          "failure": [
+            {
+              "code": "cawg.x509.test"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "actions": [
+    {
+      "action": "c2pa.opened"
+    },
+    {
+      "action": "c2pa.edited"
+    }
+  ],
+  "allActionsIncluded": false
+}
