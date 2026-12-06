@@ -1,0 +1,72 @@
+{
+  "validationResults": {
+    "activeManifest": {
+      "success": [
+        {
+          "code": "claimSignature.validated"
+        },
+        {
+          "code": "claimSignature.insideValidity"
+        },
+        {
+          "code": "assertion.dataHash.mismatch"
+        }
+      ],
+      "informational": [
+        {
+          "code": "nodot"
+        },
+        {
+          "code": "bad code!"
+        },
+        {
+          "code": "com.example.ok"
+        }
+      ],
+      "failure": [
+        {
+          "code": "claimSignature.validated"
+        },
+        {
+          "code": "com.example.broken"
+        }
+      ]
+    },
+    "ingredientDeltas": [
+      {
+        "validationDeltas": {
+          "success": [
+            {
+              "code": "signingCredential.ocsp.revoked"
+            }
+          ],
+          "informational": [],
+          "failure": [
+            {
+              "code": "a..b"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "actions": [
+    {
+      "action": "c2pa.edited"
+    },
+    {
+      "action": "c2pa.created"
+    },
+    {
+      "action": "c2pa.opened"
+    },
+    {
+      "action": "c2pa.removed"
+    },
+    {
+      "action": "c2pa.created",
+      "digitalSourceType": "ftp://example.com/x"
+    }
+  ],
+  "allActionsIncluded": "yes"
+}
